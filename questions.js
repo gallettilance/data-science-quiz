@@ -628,7 +628,7 @@ const QUESTIONS = [
         question: "Consider the 1D dataset: [-2, -1, 0, 5, 6, 7, x]. With k=2, what is the smallest value of x beyond which x will always be alone in its own cluster?",
         answer: "26",
         alternatives: ["Never", "20.5", "30.5", "36"],
-        explanation: "Let's say we start with [-2, -1, 0] as one cluster and [5, 6, 7, x] as the other. For x to be alone, 5 must move over to the first cluster, then 6 and 7. For this to happen, the mean of the first cluster must be closer to 5 than the mean of the second cluster. $\frac{5 + 6 + 7 + x}{4} - 5 > -1 - 5$ give x > 26"
+        explanation: "Let's say we start with [-2, -1, 0] as one cluster and [5, 6, 7, x] as the other. For x to be alone, 5 must move over to the first cluster, then 6 and 7. For this to happen, the mean of the first cluster must be closer to 5 than the mean of the second cluster. $\\frac{5 + 6 + 7 + x}{4} - 5 > -1 - 5$ give x > 26"
     },
     {
         id: "kmeans-15",
@@ -1045,7 +1045,7 @@ const QUESTIONS = [
         question: "Is DBSCAN well suited for the following dataset?",
         answer: "Yes",
         alternatives: ["No"],
-        explanation: "DBSCAN can identify concentric circles is their density is high enough and they're well separated.",
+        explanation: "DBSCAN can identify concentric circles if their density is high enough and they're well separated.",
         image: "images/dbscan/2.png"
     },
     {
@@ -1071,7 +1071,7 @@ const QUESTIONS = [
         question: "DBSCAN like K-means requires you to specify the number of clusters.",
         answer: "False",
         alternatives: ["True"],
-        explanation: "DBSCAN automatically determines the number of clusters based on density. You specify ε (neighborhood radius) and minPts, not the number of clusters. Counterexample: users set $\varepsilon$ and minPts; cluster count emerges from density connectivity, not a preset $k$."
+        explanation: "DBSCAN automatically determines the number of clusters based on density. You specify ε (neighborhood radius) and minPts, not the number of clusters. Counterexample: users set $\\varepsilon$ and minPts; cluster count emerges from density connectivity, not a preset $k$."
     },
     {
         id: "dbscan-9",
@@ -1332,7 +1332,7 @@ const QUESTIONS = [
         alternatives: ["True"],
         explanation: "Silhouette scores range from -1 to 1 and measure cluster quality for individual points. They're not a metric between objects."
     },
-    {
+  /*  {
         id: "clustereval-5",
         topic: "Clustering Evaluation",
         question: "What is the disagreement distance between the following two clusterings?",
@@ -1340,7 +1340,7 @@ const QUESTIONS = [
         alternatives: ["0", "1", "56"],
         explanation: "Count pairs that are in the same cluster in one partition but different clusters in the other.",
         image: "images/evaluation/dd.png"
-    },
+    },*/
     {
         id: "clustereval-6",
         topic: "Clustering Evaluation",
@@ -1678,7 +1678,7 @@ const QUESTIONS = [
         answer: "NO",
         alternatives: ["YES", "Impossible as we need to know the default class"],
         explanation: "Following the tree: Refund=NO → Marital Status=MARRIED → NO.",
-        image: "images/1.png"
+        image: "images/decisiontrees/1.png"
     },
     {
         id: "dtree-6",
@@ -1922,7 +1922,7 @@ const QUESTIONS = [
         answer: "A very large positive number",
         alternatives: ["A very small positive number", "A very large negative number", "A very small negative number"],
         explanation: "Large gamma in RBF creates more complex, localized decision boundaries. For complex patterns, higher gamma is needed.",
-        image: "images/2.png"
+        image: "images/svm/2.png"
     },
     {
         id: "svm-10",
@@ -1931,7 +1931,7 @@ const QUESTIONS = [
         answer: "A very large positive number",
         alternatives: ["A very small positive number", "A very large negative number", "A very small negative number"],
         explanation: "Large C means misclassifcations are highly penalized, so we need to set C to a very large positive number.",
-        image: "images/2.png"
+        image: "images/svm/2.png"
     },
     {
         id: "svm-11",
@@ -2369,14 +2369,14 @@ const QUESTIONS = [
         alternatives: ["True"],
         explanation: "Pairwise class boundaries are where two logits are equal (often giving probability 1/2 for that pair under softmax), not where all three probabilities are 1/3 on a single surface."
     },
-    {
+    /*{
         id: "logreg-18",
         topic: "Logistic Regression",
         question: "The negative log likelihood function is never actually negative.",
         answer: "True",
         alternatives: ["False"],
         explanation: "The negative log likelihood function is always non-negative because it is the negative of the log of a probability, which is always between 0 and 1."
-    },
+    }, */
     {
         id: "logreg-19",
         topic: "Logistic Regression",
@@ -2476,14 +2476,14 @@ const QUESTIONS = [
         alternatives: ["False"],
         explanation: "In the first case there are 16 parameters, in the second case there are 17 parameters."
     },
-    {
+    /*{
         id: "nn-12",
         topic: "Neural Networks",
         question: "Consider a binary classification task requiring 2 input neurons, 4 total hidden neurons, and 1 output neuron. There are fewer total parameters in a network where all hidden neurons are in a single hidden layer compared to a network where the neurons are split into two hidden layers of 2 neurons each.",
         answer: "False",
         alternatives: ["True"],
         explanation: "In the first case there are 17 parameters, in the second case there are 15 parameters."
-    },
+    },*/
     {
         id: "nn-13",
         topic: "Neural Networks",
